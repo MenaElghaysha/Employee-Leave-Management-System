@@ -1,11 +1,10 @@
 using Microsoft.EntityFrameworkCore;
-using EmployeeLeaveManagement.Infrastructure.Persistence;
 using EmployeeLeaveManagement.Application.Common;
 using EmployeeLeaveManagement.Domain;
 using EmployeeLeaveManagement.Domain.Entities;
 using EmployeeLeaveManagement.Domain.Enums;
 
-namespace EmployeeManagement.Infrastructure.Persistence;
+namespace EmployeeLeaveManagement.Infrastructure.Persistence;
 
 /// <summary>Creates demo data for development. Does nothing when the database already has employees.</summary>
 public class DataSeeder(AppDbContext db, IPasswordService passwords, WorkCalendar calendar, TimeProvider clock)
