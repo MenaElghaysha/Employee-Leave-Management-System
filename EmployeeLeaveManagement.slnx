@@ -1,8 +1,10 @@
 <Solution>
   <Folder Name="/backend/">
-    <Project Path="backend/EmployeeLeaveManagement.Api/EmployeeLeaveManagement.API.csproj" />
-    <Project Path="backend/EmployeeLeaveManagement.Application/EmployeeLeaveManagement.Application.csproj" />
-    <Project Path="backend/EmployeeLeaveManagement.Domain/EmployeeLeaveManagement.Domain.csproj" />
-    <Project Path="backend/EmployeeLeaveManagement.Infrastructure/EmployeeLeaveManagement.Infrastructure.csproj" />
+    <Folder Name="/src/">
+      <Project Path="backend/src/EmployeeLeaveManagement.Api/EmployeeLeaveManagement.API.csproj" />
+      <Project Path="backend/src/EmployeeLeaveManagement.Application/EmployeeLeaveManagement.Application.csproj" />
+      <Project Path="backend/src/EmployeeLeaveManagement.Domain/EmployeeLeaveManagement.Domain.csproj" />
+      <Project Path="backend/src/EmployeeLeaveManagement.Infrastructure/EmployeeLeaveManagement.Infrastructure.csproj" />
+    </Folder>
   </Folder>
 </Solution>
