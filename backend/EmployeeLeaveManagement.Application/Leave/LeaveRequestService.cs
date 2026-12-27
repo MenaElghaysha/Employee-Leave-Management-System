@@ -3,8 +3,7 @@ using EmployeeLeaveManagement.Application.Common;
 using EmployeeLeaveManagement.Domain;
 using EmployeeLeaveManagement.Domain.Entities;
 using EmployeeLeaveManagement.Domain.Enums;
-using EmployeeLeaveManagement.Domain.Exception;
-
+using EmployeeLeaveManagement.Domain.Exceptions;
 using Microsoft.EntityFrameworkCore;
 
 namespace EmployeeLeaveManagement.Application.Leave;

@@ -5,8 +5,7 @@ using EmployeeLeaveManagement.Application.Leave;
 using Microsoft.EntityFrameworkCore;
 using EmployeeLeaveManagement.Domain.Entities;
 using EmployeeLeaveManagement.Domain.Enums;
-using EmployeeLeaveManagement.Domain.Exception;
-
+using EmployeeLeaveManagement.Domain.Exceptions;
 namespace EmployeeLeaveManagement.Application.Employees;
 
 public class EmployeeService(

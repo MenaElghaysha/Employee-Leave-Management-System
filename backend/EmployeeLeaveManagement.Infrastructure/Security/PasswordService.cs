@@ -3,7 +3,7 @@ using Microsoft.AspNetCore.Identity;
 using EmployeeLeaveManagement.Application.Common;
 using EmployeeLeaveManagement.Domain.Entities;
 
-namespace EmployeeManagement.Infrastructure.Security;
+namespace EmployeeLeaveManagement.Infrastructure.Security;
 
 public class PasswordService : IPasswordService
 {

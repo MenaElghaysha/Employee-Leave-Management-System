@@ -1,6 +1,5 @@
 using EmployeeLeaveManagement.Domain.Enums;
-using EmployeeLeaveManagement.Domain.Exception;
-
+using EmployeeLeaveManagement.Domain.Exceptions;
 namespace EmployeeLeaveManagement.Domain.Entities;
 
 public class LeaveRequest : IVersioned

@@ -51,9 +51,10 @@ public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(op
             e.HasIndex(x => x.FullName);
 
             e.HasOne(x => x.Department)
-            .WithMany()
+            .WithMany(d => d.Employees)
+            .HasForeignKey(x => x.DepartmentId)
             .OnDelete(DeleteBehavior.Restrict);
-
+            
             e.HasOne(x => x.Manager)
             .WithMany()
             .HasForeignKey(x => x.ManagerId)
