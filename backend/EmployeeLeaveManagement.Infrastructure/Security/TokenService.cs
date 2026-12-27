@@ -4,10 +4,9 @@ using System.Text;
 using Microsoft.IdentityModel.JsonWebTokens;
 using Microsoft.IdentityModel.Tokens;
 using EmployeeLeaveManagement.Application.Common;
-using EmployeeLeaveManagement.Infrastructure.Security;
 using EmployeeLeaveManagement.Domain.Entities;
 
-namespace EmployeeManagement.Infrastructure.Security;
+namespace EmployeeLeaveManagement.Infrastructure.Security;
 
 public class TokenService(JwtOptions options, TimeProvider clock) : ITokenService
 {

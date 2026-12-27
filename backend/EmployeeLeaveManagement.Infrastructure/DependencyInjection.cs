@@ -1,7 +1,6 @@
 using System.Security.Claims;
 
 using EmployeeLeaveManagement.Infrastructure.Persistence;
-using EmployeeManagement.Infrastructure.Security;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.EntityFrameworkCore;
@@ -12,7 +11,6 @@ using EmployeeLeaveManagement.Application.Common;
 using EmployeeLeaveManagement.Domain;
 using EmployeeLeaveManagement.Infrastructure.Security;
 using EmployeeLeaveManagement.Domain.Enums;
-
 namespace EmployeeLeaveManagement.Infrastructure;
 
 public static class DependencyInjection

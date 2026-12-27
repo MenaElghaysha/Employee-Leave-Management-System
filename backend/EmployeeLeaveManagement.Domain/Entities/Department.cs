@@ -6,8 +6,5 @@ public class Department
 
     public required string Name { get; set; }
 
-    public bool IsActive { get; set; } = true;
-
-    public ICollection<Employee> Employees { get; set; }
-        = new List<Employee>();
+    public ICollection<Employee> Employees { get; set; } = new List<Employee>();
 }

@@ -1,7 +1,7 @@
 using EmployeeLeaveManagement.Application.Common;
-using EmployeeLeaveManagement.Domain.Exception;
-using Microsoft.AspNetCore.Diagnostics;
+using EmployeeLeaveManagement.Domain.Exceptions;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.AspNetCore.Diagnostics;
 
 namespace EmployeeLeaveManagement.Api.Errors;
 

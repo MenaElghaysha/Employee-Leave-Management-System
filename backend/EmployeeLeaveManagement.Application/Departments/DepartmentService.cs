@@ -2,7 +2,7 @@ using System.ComponentModel.DataAnnotations;
 
 using Microsoft.EntityFrameworkCore;
 using EmployeeLeaveManagement.Domain.Entities;
-using EmployeeLeaveManagement.Domain.Exception;
+using EmployeeLeaveManagement.Domain.Exceptions;
 using EmployeeLeaveManagement.Application.Auditing;
 using EmployeeLeaveManagement.Application.Common;
 

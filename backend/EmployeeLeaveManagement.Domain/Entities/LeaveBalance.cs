@@ -1,5 +1,4 @@
-using EmployeeLeaveManagement.Domain.Exception;
-
+using EmployeeLeaveManagement.Domain.Exceptions;
 namespace EmployeeLeaveManagement.Domain.Entities;
 /// <summary>
 /// Yearly balance of one employee for one leave type.

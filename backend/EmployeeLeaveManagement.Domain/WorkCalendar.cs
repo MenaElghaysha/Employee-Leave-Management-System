@@ -1,5 +1,4 @@
-using EmployeeLeaveManagement.Domain.Exception;
-
+using EmployeeLeaveManagement.Domain.Exceptions;
 namespace EmployeeLeaveManagement.Domain;
 public class WorkCalendar(params DayOfWeek[] weekendDays)
 {
