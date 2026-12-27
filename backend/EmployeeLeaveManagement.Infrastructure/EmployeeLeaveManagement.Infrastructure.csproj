@@ -3,6 +3,10 @@
   <ItemGroup>
     <ProjectReference Include="..\EmployeeLeaveManagement.Application\EmployeeLeaveManagement.Application.csproj" />
     <ProjectReference Include="..\EmployeeLeaveManagement.Domain\EmployeeLeaveManagement.Domain.csproj" />
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />  <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.11" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="8.0.11" />
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.2.1" />
+
   </ItemGroup>
 
   <PropertyGroup>
