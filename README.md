@@ -1,4 +1,4 @@
-# Employee Management System
+# Employee Leave Management System
 
 ASP.NET Core Web API (.NET 10), React with TypeScript, SQLite.
 
@@ -9,7 +9,7 @@ You need the [.NET 10 SDK](https://dotnet.microsoft.com/download) and Node.js 22
 ```bash
 # Terminal 1: API on http://localhost:5080
 cd backend
-dotnet run --project src/EmployeeManagement.Api
+dotnet run --project src/EmployeeLeaveManagement.Api
 
 # Terminal 2: web app on http://localhost:5173
 cd frontend
@@ -35,14 +35,14 @@ dotnet test
 
 ## Architecture
 
-```
+```text
 backend/src
-  EmployeeManagement.Domain          Entities and business rules. No dependencies.
-  EmployeeManagement.Application     Use cases (services), DTOs and interfaces.
-  EmployeeManagement.Infrastructure  EF Core, JWT, password hashing, seed data.
-  EmployeeManagement.Api             Controllers and error handling.
+  EmployeeLeaveManagement.Domain          Entities and business rules. No dependencies.
+  EmployeeLeaveManagement.Application     Use cases (services), DTOs and interfaces.
+  EmployeeLeaveManagement.Infrastructure  EF Core, JWT, password hashing, seed data.
+  EmployeeLeaveManagement.Api             Controllers and error handling.
 backend/tests
-  EmployeeManagement.UnitTests       Tests of the leave rules.
+  EmployeeLeaveManagement.UnitTests       Tests of the leave rules.
 frontend/src
   api          HTTP client and types
   auth         Signed-in user and role check
@@ -103,14 +103,19 @@ Errors always look like this. `errors` is only present for invalid fields.
 ## Concurrency
 
 **Two managers decide on the same request at the same time.**
+
 `LeaveRequest` and `LeaveBalance` have a `Version` that changes on every save (optimistic concurrency).
+
 EF Core updates a row only if its version is still the one that was read. The first decision is saved. The second one changes nothing and gets `409 Conflict`.
 
 **Two different requests of the same employee are approved at the same time.**
+
 Both change the same balance row, so the same check applies. One may get `409` and can simply be tried again.
+
 The balance cannot go below zero, because the days are already reserved as *pending* when a request is submitted.
 
 **An employee submits two overlapping requests at the same time.**
+
 Submitting runs in a serializable transaction. The overlap check, the balance check and the insert cannot be interleaved, so only one request is accepted.
 
 The request, the balance and the audit entry are always saved together or not at all.
